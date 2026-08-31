@@ -36,17 +36,16 @@ def sanitize_filename(
     default: str = "index",
     max_length: int = MAX_FILENAME_LENGTH,
 ) -> str:
-    r"""Sanitize a URL path into a safe filename that is safe for
-    most platforms.
+    r"""Sanitizes a URL path into a safe filename that is she for most platforms.
 
     Args:
-        url_name (str): The URL path to sanitize.
-        default (str): Default name if sanitization results in empty string.
-            (default: :obj:`"index"`)
-        max_length (int): Maximum length of the filename.
-            (default: :obj:`MAX_FILENAME_LENGTH`)
-
-    Returns:
+        url_name(str): The URL path to sanatize.
+        default ( str,optional):Default name if sanitization results in an
+           empty string.(deault: :obj:"index")
+        max_length(int, optional):Maximum length of the filename.
+          (default::obj: MAX_FILENAME_LENGTH)
+    
+        Returns:
         str: A sanitized filename safe for most platforms.
     """
     if max_length < 1:
